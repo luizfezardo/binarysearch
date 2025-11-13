@@ -1,0 +1,14 @@
+C:\Users\444418\Documents\Projeto2\binarysearch\bin\Debug\net9.0\binarysearch.exe
+C:\Users\444418\Documents\Projeto2\binarysearch\bin\Debug\net9.0\binarysearch.deps.json
+C:\Users\444418\Documents\Projeto2\binarysearch\bin\Debug\net9.0\binarysearch.runtimeconfig.json
+C:\Users\444418\Documents\Projeto2\binarysearch\bin\Debug\net9.0\binarysearch.dll
+C:\Users\444418\Documents\Projeto2\binarysearch\bin\Debug\net9.0\binarysearch.pdb
+C:\Users\444418\Documents\Projeto2\binarysearch\obj\Debug\net9.0\binarysearch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\444418\Documents\Projeto2\binarysearch\obj\Debug\net9.0\binarysearch.AssemblyInfoInputs.cache
+C:\Users\444418\Documents\Projeto2\binarysearch\obj\Debug\net9.0\binarysearch.AssemblyInfo.cs
+C:\Users\444418\Documents\Projeto2\binarysearch\obj\Debug\net9.0\binarysearch.csproj.CoreCompileInputs.cache
+C:\Users\444418\Documents\Projeto2\binarysearch\obj\Debug\net9.0\binarysearch.dll
+C:\Users\444418\Documents\Projeto2\binarysearch\obj\Debug\net9.0\refint\binarysearch.dll
+C:\Users\444418\Documents\Projeto2\binarysearch\obj\Debug\net9.0\binarysearch.pdb
+C:\Users\444418\Documents\Projeto2\binarysearch\obj\Debug\net9.0\binarysearch.genruntimeconfig.cache
+C:\Users\444418\Documents\Projeto2\binarysearch\obj\Debug\net9.0\ref\binarysearch.dll
